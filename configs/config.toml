@@ -1,0 +1,21 @@
+[app]
+# Название приложения
+name = "AuthApp"
+# Максимальное количество попыток входа
+max_login_attempts = 3
+# Время блокировки пользователя (сек)
+lock_timeout_sec = 300
+
+[database]
+# Тип базы данных (для будущей расширяемости)
+type = "sqlite"
+# Путь к файлу базы данных SQLite
+path = "./data/users.db"
+
+[security]
+# Тип хеширования пароля
+password_hash = "sha256"
+
+[ui]
+# Показать приветственное сообщение при старте
+show_welcome = true
