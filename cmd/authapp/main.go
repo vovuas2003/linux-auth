@@ -79,8 +79,8 @@ func main() {
 		}
 
 		// Предложение очистки формы (логическое)
-		if ui.AskReset() {
-			continue
+		if !ui.AskReset() {
+			break
 		}
 	}
 
