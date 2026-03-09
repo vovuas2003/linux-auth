@@ -155,8 +155,16 @@ bash scripts/config_sast.sh
 
 ## Запуск анализа
 
+Человекочитаемые результаты (txt формат файлов):
+
 ```bash
 bash scripts/run_sast.sh
 ```
 
-Результаты анализа в sast_results
+Вывод в формате sarif:
+
+```bash
+bash scripts run_sast_sarif.sh
+```
+
+Результаты анализа в sast_results (3 утилиты для SAST).
