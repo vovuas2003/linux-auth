@@ -9,4 +9,7 @@ echo "Запуск bearer"
 echo "Запуск golangci-lint"
 ./bin/golangci-lint run > sast_results/golangci-lint.txt
 
+echo "Запуск gosec"
+./bin/gosec -out sast_results/gosec.txt ./...
+
 echo "Анализ завершён, результаты в sast_results"
