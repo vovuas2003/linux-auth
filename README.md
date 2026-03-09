@@ -144,3 +144,19 @@ bash scripts/run.sh
 ```
 ./build/release/add_user -username test -password 1234
 ```
+
+# SAST анализ
+
+## Настройка окружения
+
+```bash
+bash scripts/config_sast.sh
+```
+
+## Запуск анализа
+
+```bash
+bash scripts/run_sast.sh
+```
+
+Результаты анализа в sast_results
