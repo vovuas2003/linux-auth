@@ -144,3 +144,13 @@ bash scripts/run.sh
 ```
 ./build/release/add_user -username test -password 1234
 ```
+
+## Запуск фаззинга
+
+Сначала соберите приложение и инициализируйте тестовую базу (init_users).
+
+Далее:
+
+1. cd myfuzz
+ 
+2. ./run_fuzz.sh
