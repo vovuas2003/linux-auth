@@ -2,7 +2,7 @@ package myfuzz
 
 import (
 	"bytes"
-	"fmt"
+
 	"linux-auth/internal/auth"
 	"linux-auth/internal/db"
 )
