@@ -10,4 +10,7 @@ require (
 	golang.org/x/term v0.38.0
 )
 
-require golang.org/x/sys v0.39.0 // indirect
+require (
+	github.com/dvyukov/go-fuzz v0.0.0-20240924070022-e577bee5275c // indirect
+	golang.org/x/sys v0.39.0 // indirect
+)
