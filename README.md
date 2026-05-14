@@ -236,6 +236,8 @@ bash scripts run_sast_sarif.sh
 
 ## Анализ зависимостей на известные уязвимости
 
+Используется версия govulncheck 1.1.4, т.к. следующие (1.2.0, 1.3.0) требуют Go версии 1.25.
+
 1. cd govulncheck
 
 2. ./install.sh
