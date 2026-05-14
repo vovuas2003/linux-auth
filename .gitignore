@@ -1,3 +1,9 @@
 build/
 data/
 bin/
+
+AFLplusplus/
+aflfuzz/configs/
+aflfuzz/fuzz_out/
+
+test_data.db
